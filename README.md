@@ -8,11 +8,11 @@ Graduate student in Advanced Data Analytics (AI concentration) at the University
 
 ## Selected projects
 
-[Read the full project case studies →](https://github.com/BhavanaMyneni/data-analytics-portfolio)
+Explore the [Data Analytics & Applied Machine Learning Portfolio](https://github.com/BhavanaMyneni/data-analytics-portfolio) for executable workflows, evaluation results, technical methods, and reproducibility instructions.
 
-The results below are from my academic project summaries. Source code and reproducibility materials will be added as available.
+The following table summarizes academic project experience. Portfolio evaluation results and dataset details are documented in the repository.
 
-| Project | Methods | Reported outcome |
+| Project | Methods | Academic project outcome |
 | --- | --- | --- |
 | Texas Triangle Housing Valuation (in progress) | Zillow ZHVI, panel data, VIF, chronological validation | 404 metro-month records; log transform reduced skewness from 0.839 to 0.330 |
 | Chicago Weekly Crime Forecasting | RNN, BiRNN, LSTM, GRU, ARIMA | 8.5M+ incidents; GRU test RMSE 277.89 |
