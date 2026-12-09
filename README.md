@@ -8,6 +8,8 @@ Graduate student in Advanced Data Analytics (AI concentration) at the University
 
 ## Selected projects
 
+[Read the full project case studies →](https://github.com/BhavanaMyneni/data-analytics-portfolio)
+
 The results below are from my academic project summaries. Source code and reproducibility materials will be added as available.
 
 | Project | Methods | Reported outcome |
